@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://decorarestoration.com/sitemap.xml
+Sitemap: https://andrewsforestryandconstruction.ca/sitemap.xml

@@ -1,108 +1,113 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://decorarestoration.com/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/about/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/about/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/contact/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/contact/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/blog/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/merchandise/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/blog/5-signs-condo-balcony-needs-attention/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/blog/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/blog/what-is-building-envelope-restoration/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/blog/pine-vs-cedar-lumber/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://andrewsforestryandconstruction.ca/blog/why-custom-sawmilling/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://andrewsforestryandconstruction.ca/services/pine-lumber/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/services/building-envelope/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/services/cedar-lumber/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/services/balcony-restoration/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/services/custom-sawmilling/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/services/masonry-repair/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/services/excavation/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/services/parking-garage-restoration/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/services/construction/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/services/maintenance-programs/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/douglas/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/scarborough/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/renfrew/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/toronto/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/pembroke/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/mississauga/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/eganville/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/north-york/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/cobden/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/etobicoke/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/arnprior/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/markham/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/petawawa/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/vaughan/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/beachburg/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/richmond-hill/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/calabogie/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://decorarestoration.com/areas/oakville/</loc>
+    <loc>https://andrewsforestryandconstruction.ca/areas/killaloe/</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://decorarestoration.com/areas/brampton/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
 </urlset>
