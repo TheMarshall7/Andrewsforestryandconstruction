@@ -47,7 +47,7 @@ body{background:var(--near-black);color:var(--white);font-family:var(--font-sans
 .display-sm{font-size:clamp(2rem,4vw,3rem)}
 .serif{font-family:var(--font-display)}
 .gold{color:var(--gold)}
-.gold-text{background:linear-gradient(135deg,#4a9c54,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.gold-text{background:linear-gradient(135deg,#4a9c54,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:inline-block;padding-bottom:0.12em;line-height:1.25;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .muted{color:var(--text-muted)}
 .overline{font-family:var(--font-condensed);font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
 
@@ -148,7 +148,7 @@ nav.scrolled .nav-phone:hover{background:var(--gold-light);border-color:var(--go
 #hero .hero-sub{color:rgba(255, 255, 255, 0.8) !important}
 #hero .overline{color:var(--gold) !important}
 #hero .hero-eyebrow::before{background:var(--gold) !important}
-#hero .stat-number{color:var(--gold) !important}
+#hero .stat-number{color:rgba(255, 255, 255, 0.5) !important}
 #hero .stat-label{color:rgba(255, 255, 255, 0.6) !important}
 #hero .hero-scroll span{color:rgba(255, 255, 255, 0.6) !important}
 #hero .btn-primary {color:#000000 !important}
@@ -270,7 +270,8 @@ nav.scrolled .nav-phone:hover{background:var(--gold-light);border-color:var(--go
   color: #ffffff !important;
 }
 .why-section-logo,
-.process-section-logo {
+.process-section-logo,
+.areas-section-logo {
   position: absolute;
   top: 2rem;
   right: 2rem;
@@ -281,32 +282,16 @@ nav.scrolled .nav-phone:hover{background:var(--gold-light);border-color:var(--go
   opacity: 0.95;
   pointer-events: none;
 }
-.areas-section-logo {
-  position: absolute;
-  top: 2rem;
-  left: 2rem;
-  width: clamp(110px, 16vw, 190px);
-  height: auto;
-  z-index: 2;
-  border-radius: 6px;
-  opacity: 0.95;
-  pointer-events: none;
-}
 @media(max-width:768px){
   .why-section-logo,
-  .process-section-logo {
+  .process-section-logo,
+  .areas-section-logo {
     top: 1.25rem;
     right: 1.25rem;
     width: clamp(88px, 24vw, 130px);
   }
-  .areas-section-logo {
-    top: 1.25rem;
-    left: 1.25rem;
-    width: clamp(88px, 24vw, 130px);
-  }
   #why .container,
-  #process .container,
-  #areas .container {
+  #process .container {
     padding-top: 4.5rem;
   }
 }
@@ -789,7 +774,7 @@ footer{background:#000000 !important;border-top:1px solid rgba(255,255,255,0.1);
         <div class="hero-eyebrow reveal">
           <span class="overline">Douglas, Ontario · Ottawa Valley</span>
         </div>
-        <h1 id="hero-headline" class="display display-lg hero-headline reveal reveal-delay-1" style="font-size:clamp(2.2rem, 5vw, 4rem); line-height:1.15;">
+        <h1 id="hero-headline" class="display display-lg hero-headline reveal reveal-delay-1" style="font-size:clamp(2.2rem, 5vw, 4rem); line-height:1.2;">
           Pine & Cedar Lumber<br>Plus Excavation<br><em class="gold-text" style="font-style:italic">Built Local</em>
         </h1>
         <p class="hero-sub reveal reveal-delay-2">
@@ -1377,5 +1362,6 @@ function handleSubmit(e){
   return false;
 }
 </script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a2ab2e5b48bf7b6a328b06b"></script>
 </body>
 </html>
