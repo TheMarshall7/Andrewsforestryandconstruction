@@ -270,8 +270,7 @@ nav.scrolled .nav-phone:hover{background:var(--gold-light);border-color:var(--go
   color: #ffffff !important;
 }
 .why-section-logo,
-.process-section-logo,
-.areas-section-logo {
+.process-section-logo {
   position: absolute;
   top: 2rem;
   right: 2rem;
@@ -282,13 +281,25 @@ nav.scrolled .nav-phone:hover{background:var(--gold-light);border-color:var(--go
   opacity: 0.95;
   pointer-events: none;
 }
+.areas-section-logo {
+  display: block;
+  width: clamp(110px, 16vw, 170px);
+  height: auto;
+  margin-bottom: 1.5rem;
+  border-radius: 6px;
+  opacity: 0.95;
+  pointer-events: none;
+}
 @media(max-width:768px){
   .why-section-logo,
-  .process-section-logo,
-  .areas-section-logo {
+  .process-section-logo {
     top: 1.25rem;
     right: 1.25rem;
     width: clamp(88px, 24vw, 130px);
+  }
+  .areas-section-logo {
+    width: clamp(88px, 28vw, 130px);
+    margin-bottom: 1.25rem;
   }
   #why .container,
   #process .container {
@@ -580,11 +591,14 @@ details[open] .faq-icon {
 /* =====================
    FINAL CTA
    ===================== */
-#final-cta{background:var(--charcoal);text-align:center;padding:8rem 0;position:relative;overflow:hidden}
-#final-cta::before{content:'ANDREWS';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--font-sans);font-size:clamp(6rem,18vw,18rem);font-weight:700;color:rgba(47,107,58,0.04);white-space:nowrap;pointer-events:none;line-height:1}
+#final-cta{background:#000000;text-align:center;padding:8rem 0;position:relative;overflow:hidden;color:#ffffff}
+#final-cta::before{content:'ANDREWS';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:var(--font-sans);font-size:clamp(6rem,18vw,18rem);font-weight:700;color:rgba(47,107,58,0.08);white-space:nowrap;pointer-events:none;line-height:1;z-index:0}
 #final-cta .container{position:relative;z-index:1}
-#final-cta h2{margin-bottom:1.5rem}
-#final-cta p{color:var(--text-muted);max-width:480px;margin:0 auto 3rem;font-size:1rem}
+.final-cta-logo{display:block;width:clamp(180px,32vw,360px);height:auto;margin:0 auto 1rem;border-radius:8px}
+#final-cta h2{margin-bottom:1.5rem;color:#ffffff !important}
+#final-cta p{color:#94a3b8;max-width:480px;margin:0 auto 3rem;font-size:1rem}
+#final-cta .btn-outline{color:#ffffff;border-color:rgba(255,255,255,0.35)}
+#final-cta .btn-outline:hover{border-color:var(--gold);color:var(--gold-light);background:rgba(47,107,58,0.1)}
 #final-cta .cta-btns{display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap}
 
 /* =====================
@@ -1061,6 +1075,12 @@ footer{background:#000000 !important;border-top:1px solid rgba(255,255,255,0.1);
         </div>
       </div>
     </div>
+    <div style="text-align:center;margin-top:3rem;" class="reveal reveal-delay-3">
+      <a href="https://maps.app.goo.gl/rei7Y73avC3PkpV16" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        Leave a Review on Google
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -1195,17 +1215,17 @@ footer{background:#000000 !important;border-top:1px solid rgba(255,255,255,0.1);
 
 <!-- ========== AREAS SERVED ========== -->
 <section id="areas" aria-labelledby="areas-heading">
-  <img src="/assets/logo.png" alt="" class="areas-section-logo" aria-hidden="true">
   <div class="container">
     <div class="areas-content">
       <div>
-        <p class="overline reveal">Service Coverage</p>
-        <h2 id="areas-heading" class="display display-md reveal reveal-delay-1">Ottawa Valley<br>Areas We Serve.</h2>
-        <div class="gold-line reveal reveal-delay-2"></div>
-        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;margin-bottom:2rem" class="reveal reveal-delay-3">
+        <img src="/assets/logo.png" alt="" class="areas-section-logo reveal" aria-hidden="true">
+        <p class="overline reveal reveal-delay-1">Service Coverage</p>
+        <h2 id="areas-heading" class="display display-md reveal reveal-delay-2">Ottawa Valley<br>Areas We Serve.</h2>
+        <div class="gold-line reveal reveal-delay-3"></div>
+        <p style="color:var(--text-muted);font-size:0.95rem;line-height:1.8;margin-bottom:2rem" class="reveal reveal-delay-4">
           Based in Douglas, ON, we deliver lumber and provide excavation and construction services throughout Renfrew County and the Ottawa Valley.
         </p>
-        <a href="/contact/" class="btn-primary reveal reveal-delay-4">Check Your Area →</a>
+        <a href="/contact/" class="btn-primary reveal reveal-delay-5">Check Your Area →</a>
       </div>
       <div>
         <div class="areas-list reveal reveal-delay-1">
@@ -1267,12 +1287,13 @@ footer{background:#000000 !important;border-top:1px solid rgba(255,255,255,0.1);
 <!-- ========== FINAL CTA ========== -->
 <section id="final-cta" aria-labelledby="final-cta-heading">
   <div class="container">
-    <p class="overline reveal">Ready to Build?</p>
-    <h2 id="final-cta-heading" class="display display-lg reveal reveal-delay-1">
+    <img src="/assets/logo.png" alt="" class="final-cta-logo reveal" aria-hidden="true">
+    <p class="overline reveal reveal-delay-1">Ready to Build?</p>
+    <h2 id="final-cta-heading" class="display display-lg reveal reveal-delay-2">
       Quality Lumber<br>Starts <span class="gold-text">Local.</span>
     </h2>
-    <p class="reveal reveal-delay-2">Whether you need a truckload of pine, custom cedar milling, or excavation for your next project — Andrews Forestry & Construction is ready to help.</p>
-    <div class="cta-btns reveal reveal-delay-3">
+    <p class="reveal reveal-delay-3">Whether you need a truckload of pine, custom cedar milling, or excavation for your next project — Andrews Forestry & Construction is ready to help.</p>
+    <div class="cta-btns reveal reveal-delay-4">
       <a href="tel:+16134336644" class="btn-primary">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.07a16 16 0 0 0 6.02 6.02l1.36-1.36a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
         Call 613-433-6644
